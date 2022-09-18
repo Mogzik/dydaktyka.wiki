@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+     <html lang="pl-PL">
+	<html>
+	<head>
+		<meta charset="utf-8">
+	            <title> Maksymilian Mazgaj	</title>
+	</head>
+<body>
+	Maksymilian Mazgaj
+<p align="right"> <font color="red" size="7" face="Arial"> Maksymilian</font> </p> <br>
+
+<p align="right"> <font color="red" size="6" face="Arial"> Maksymilian</font> </p> <br>
+
+<p align="right"> <font color="red" size="5" face="Arial"> Maksymilian</font> </p> <br>
+
+<p align="right"> <font color="red" size="4" face="Arial"> Maksymilian</font> </p> <br>
+
+<p align="right"> <font color="red" size="3" face="Arial"> Maksymilian</font> </p> <br>
+
+<p align="right"> <font color="red" size="2" face="Arial"> Maksymilian</font> </p> <br>
+
+<p align="right"> <font color="red" size="1" face="Arial"> Maksymilian</font> </p> <br>
+
+<h1> Mazgaj </h1><br>
+<h2> Mazgaj </h2><br>
+<h3> Mazgaj </h3><br>
+<h4> Mazgaj </h4><br>
+<h5> Mazgaj </h5><br>
+<h6> Mazgaj </h6><br>
+
+<p> <font color="Brown" size="3" face="Arial"> :( smutek</font> </p> <br>
+<p> <font color="Orange" size="3" face="Courier New"> :) radość </font> </p> <br>
+<p> <font color="Red" size="3" face="Times New Roman"> ;( płacz</font> </p> <br>
+<p> <font color="Purple" size="3" face="Verdana"> :/ zawód</font> </p> <br>
+<p> <font color="Blue" size="3" face="Cosmic"> :0 zdziwienie </font> </p> <br>
+<p> <font color="Green" size="3" face="Papyrus"> :D Szeroki uśmiech</font> </p> <br>
+<br>
+<p> <u> 80-180 </u>  <b> Gdansk </b> <strike> Jabłoniowa </strike> <i>72/</i> <u> </u>15</p> 
+<br>
+<br>
+<br>
+<p align="center"> <font color="Green" size="7" face="Arial">Ulubiony aktor: grzes </font> </p> <br>
+<br>
+<p align="center"> <font color="Blue" size="5" face="Cosmic">Ulubiony zespoł muzyczny: grzes </font></font> </p>
+<br> 
+<br>
+<p align="center"> <font color="Purple" size="2.3" face="Papyrus">Data urodzenia: 13 czerwca 1980.</font> </p>
+
+<p> H<sub>2</sub>S0<sub>4</sub>
+<br>
+<p>  <sub>x*x=x</sub>2
+
+<h1 ALIGN=left >Żart o programiście</h1>
+<FIELDSET>
+        <body bgcolor="silver"> 
+		
+
+
+		<LEGEND> <p align=left> Programista w aptece</p> </LEGEND>
+           Przychodzi programista do apteki i mówi:<br>
+          - Poprosze witaminę C++<br>
+	    <HR SIZE=10 WIDTH=650 ALIGN=left  COLOR=orange>
+		  <!- Maksymilian Mazgaj -> </body>
+</FIELDSET>
+<h3 ALIGN=center >Żart o Jasiu</h2>
+<FIELDSET>
+       
+	   
+		<LEGEND> <p align=left> Lekcja Biologi</p> </LEGEND>
+          - Jak się nazywa największy zwierz mieszkający w naszych lasach?<br>
+          - Pyta sie pani Jasia.
+          - Dźwiedź.
+          - Chyba niedźwiedź?
+          - Jeśli nie dźwiedź, to ja nie wiem<br>
+    <HR SIZE=10 WIDTH=650 ALIGN=center  COLOR=blue>
+		  <!- Maksymilian Mazgaj -> </body>
+	</FIELDSET>
+
+
+</body>
+
+
+
+</html>
